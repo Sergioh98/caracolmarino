@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0c3c44;
+  color: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #0b6b75, #0ea5a5);
+}
+
+.menu, .pedido {
+  padding: 20px;
+}
+
+h2 {
+  color: #7fffd4;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 5px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.item button {
+  background: #25d366;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.wspp {
+  width: 100%;
+  padding: 15px;
+  background: #25d366;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #062b33;
+}

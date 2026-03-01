@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Caracol Marino | Menú</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="stylos.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>🐚 Caracol Marino</h1>
+  <p>Mariscos frescos con sabor a costa</p>
+</header>
+
+<section class="menu">
+
+  <h2>Menú del día</h2>
+  <div class="item">
+    <span>Arroz con camarones</span>
+    <button data-product="Arroz con camarones - $25.000">Agregar</button>
+  </div>
+  <div class="item">
+    <span>Espagueti con camarones</span>
+    <button data-product="Espagueti con camarones - $25.000">Agregar</button>
+  </div>
+
+  <h2>Ceviches</h2>
+  <div class="item"><span>Ceviche mini</span><button data-product="Ceviche mini - $15.000">Agregar</button></div>
+  <div class="item"><span>Ceviche mediano</span><button data-product="Ceviche mediano - $20.000">Agregar</button></div>
+  <div class="item"><span>Ceviche grande</span><button data-product="Ceviche grande - $30.000">Agregar</button></div>
+  <div class="item"><span>Ceviche bomba</span><button data-product="Ceviche bomba - $30.000">Agregar</button></div>
+
+  <h2>Platos fuertes</h2>
+  <div class="item"><span>Plato caracol Marino</span><button data-product="Plato caracol miamo - $40.000">Agregar</button></div>
+  <div class="item"><span>Chopsuy mixto</span><button data-product="Chosu mixto - $25.000">Agregar</button></div>
+  <div class="item"><span>Chopsuy con camarón</span><button data-product="Chosu con camarón - $15.000">Agregar</button></div>
+  <div class="item"><span>Costillas caramelizadas</span><button data-product="Costillas caramelizadas - $15.000">Agregar</button></div>
+  <div class="item"><span>Trucha al ajillo</span><button data-product="Trucha al ajillo - $25.000">Agregar</button></div>
+  <div class="item"><span>Salmón al ajillo</span><button data-product="Salmón al ajillo - $30.000">Agregar</button></div>
+
+</section>
+
+<section class="pedido">
+  <h2>🧾 Tu pedido</h2>
+  <ul id="listaPedido"></ul>
+
+  <button id="enviarWspp" class="wspp">
+    📲 Enviar pedido por WhatsApp
+  </button>
+</section>
+
+<footer>
+  <p>Gracias por apoyar lo local 🌊</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
